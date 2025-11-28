@@ -1,0 +1,303 @@
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 120px;
+}
+
+.head_top_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 48px;
+  color: white;
+  font-weight: 100;
+  background-color: red;
+}
+
+.head_elements {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.head_left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+nav a:first-child {
+  border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+.shop_btn {
+  padding: 4px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
+
+.head_right {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.head_right input {
+  text-align: center;
+  outline: none;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(183, 183, 183);
+}
+
+.log_btn {
+  padding: 4px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
+
+.shopnow_link {
+  color: white;
+  font-weight: bold;
+}
+
+.producbutton {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 13px;
+  font-size: 14px;
+  border-radius: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.shopcontainer{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+    margin: auto;
+    width: 1224px;
+    height: 660px;
+    margin-top: 30px;
+    border: 1px solid black;
+}
+.shopcont1{
+  flex-direction: column;
+  width: 230px;
+  height: 600px;
+}
+.cont1conts{
+  display: flex;
+  flex-direction: column;
+  overflow: hidden;
+  width: 230px;
+  height: 250px;
+}
+.cont1conts a{
+  margin-top: 10px;
+  font-size: 20px;
+  font-weight: bold;
+  text-decoration: none;
+  color: black;
+}
+.cont1conts p{
+  margin-bottom: -2px;
+}
+.shopcont1 input{
+  width: 100%;
+  height: 30px;
+  border: 1px solid grey ;
+  border-radius: 5px;
+}
+
+
+
+
+.shopcont2{
+  width: 950px;
+  height: 500px;
+}
+.cont2verx{
+  width: 950px;
+  height: 100px;
+}
+.cont2verx button{
+  width: 100px;
+  height: 30px;
+  border-radius: 5px;
+  border: none;
+  color: white;
+  background-color: red;
+}
+.cont2verx select{
+  width: 200px;
+  height: 25px;
+  border: none;
+  border-radius: 5px;
+}
+
+
+
+
+
+.cont2vniz{
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  width: 950px;
+  height: 420px;
+}
+.cont2products{
+  flex-direction: row;
+  overflow: hidden;
+  width: 210px;
+  height: 410px;
+}
+.imgdivs{
+  width: 210px;
+  height: 230px;
+}
+.imgdivs img{
+  width: 100%;
+  height: 100%;
+}
+.cont2products button{
+  width: 100%;
+  height: 40px;
+  font-weight: 200;
+  color: white;
+  border-radius: 5px;
+  border: none;
+  background-color: rgb(28, 27, 27);
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  width: 100%;
+  height: 430px;
+  background-color: red;
+  margin-top: 200px;
+}
+
+.copyright_p {
+  text-align: center;
+  padding: 20px 0 0 0;
+  border-top: 1px solid grey;
+}
+
+.footer_content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
+}
+.item {
+  flex-direction: row;
+  width: 250px;
+  height: 300px;
+}
+.item input{
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid white;
+  background: none;
+}
+
+.item h2 {
+  color: white;
+}
+.item a{
+  display: block;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  margin-bottom: 15px;
+  transition: color 0.3s ease-out;
+}
+a:hover {
+    color: black;
+}
+#item5 p{
+    color: grey;
+    font-size: 13px;
+}
+.item p {
+  color: white;
+}
+.qrtd{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    width: 250px;
+    height: 110px;
+}
+.googleandapple{
+    flex-direction: row;
+    width: 110px;
+    height: 84px;
+}
+
+.item5links{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    width: 250px;
+    height: 30px;
+}
+

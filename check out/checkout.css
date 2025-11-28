@@ -1,0 +1,337 @@
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 120px;
+}
+
+.head_top_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 48px;
+  color: white;
+  font-weight: 100;
+  background-color: red;
+}
+
+.head_elements {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.head_left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+nav a:first-child {
+  border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+.shop_btn {
+  padding: 4px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
+
+.head_right {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.head_right input {
+  text-align: center;
+  outline: none;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(183, 183, 183);
+}
+
+.log_btn {
+  padding: 4px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
+
+.shopnow_link {
+  color: white;
+  font-weight: bold;
+}
+
+.producbutton {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 13px;
+  font-size: 14px;
+  border-radius: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.checkoutcontainer{
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  margin: auto;
+  width: 1186px;
+  height: 620px;
+  margin-top: 10px;
+}
+.twodivs{
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  flex-direction: column;
+  width:550px;
+  height: 620px;
+  gap: 6px;
+  margin-bottom: 0px;
+}
+select{
+  width: 550px;
+  height: 40px;
+  border: 1px solid grey;
+  border-radius: 4px;
+}
+.twodivsgroup label {
+  margin-bottom: 5px;
+  font-weight: 400;
+}
+
+.twodivsgroup input {
+  width: 550px;
+  height: 40px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+.twodivs2{
+  font-family: Arial, sans-serif;
+    width: 550px;
+    height: 570px;
+    margin: 20px auto;
+    padding: 20px;
+
+}
+.logos {
+    gap: 5px;
+    margin-bottom: 20px;
+}
+.logos img {
+  width: 100%;
+    height: 50px;
+}
+
+.twodivs2 input {
+    width: 100%;
+    height: 40px;
+    margin-bottom: 10px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 16px;
+}
+
+.cartinfo {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+}
+
+
+hr {
+    border: 0;
+    height: 1px;
+    background: #eee;
+    margin: 15px 0;
+}
+
+.summary, .shipping, .total {
+    display: flex;
+    justify-content: space-between;
+    margin-bottom: 10px;
+    font-size: 16px;
+}
+
+.total {
+    font-size: 18px;
+    margin-top: 20px;
+}
+
+.free {
+    color: #008000;
+}
+
+button {
+    width: 200px;
+    height: 40px;
+    background-color: #d9534f;
+    color: white;
+    border: none;
+    border-radius: 4px;
+    font-size: 15px;
+    margin-top: 20px;
+    
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  width: 100%;
+  height: 430px;
+  background-color: red;
+  margin-top: 200px;
+}
+
+.copyright_p {
+  text-align: center;
+  padding: 20px 0 0 0;
+  border-top: 1px solid grey;
+}
+
+.footer_content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
+}
+.item {
+  flex-direction: row;
+  width: 250px;
+  height: 300px;
+}
+.item input{
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid white;
+  background: none;
+}
+
+.item h2 {
+  color: white;
+}
+.item a{
+  display: block;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  margin-bottom: 15px;
+  transition: color 0.3s ease-out;
+}
+a:hover {
+    color: black;
+}
+#item5 p{
+    color: grey;
+    font-size: 13px;
+}
+.item p {
+  color: white;
+}
+.qrtd{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    width: 250px;
+    height: 110px;
+}
+.googleandapple{
+    flex-direction: row;
+    width: 110px;
+    height: 84px;
+}
+
+.item5links{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    width: 250px;
+    height: 30px;
+}

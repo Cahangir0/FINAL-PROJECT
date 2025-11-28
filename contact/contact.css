@@ -1,0 +1,304 @@
+body {
+  height: 100vh;
+  margin: 0;
+  padding: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  height: 120px;
+}
+
+.head_top_div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 100%;
+  height: 48px;
+  color: white;
+  font-weight: 100;
+  background-color: red;
+}
+
+.head_elements {
+  width: 100%;
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+}
+
+.head_left {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  gap: 30px;
+}
+
+nav {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 50px;
+}
+
+nav a {
+  text-decoration: none;
+  color: black;
+}
+
+nav a:first-child {
+  border-bottom: 1px solid rgb(0, 0, 0);
+}
+
+.shop_btn {
+  padding: 4px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
+
+.head_right {
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  gap: 20px;
+}
+
+.head_right input {
+  text-align: center;
+  outline: none;
+  padding: 5px;
+  border: none;
+  border-radius: 5px;
+  background-color: rgb(183, 183, 183);
+}
+
+.log_btn {
+  padding: 4px 18px;
+  border: none;
+  border-radius: 5px;
+  font-size: 20px;
+  background-color: red;
+  color: white;
+}
+
+.shopnow_link {
+  color: white;
+  font-weight: bold;
+}
+
+.producbutton {
+  background-color: red;
+  color: white;
+  border: none;
+  padding: 13px;
+  font-size: 14px;
+  border-radius: 3px;
+}
+
+
+
+
+
+
+
+
+
+
+
+.contactcont{
+    display: flex;
+    justify-content: space-around;
+    margin: auto;
+    width: 1450px;
+    height: 600px;
+    margin-top: 30px;
+}
+.infos{
+    display: flex;
+    flex-direction: column;
+   justify-content: space-between;
+    width: 500px;
+    height: 600px;
+    border-radius: 10px;
+    box-shadow: 0px 0px 12px 5px rgba(0,0,0,0.74);
+}
+hr{
+  width: 100%;
+  border:1px solid grey;
+}
+.info1{
+  padding: 20px;
+    width: 500px;
+    height: 250px;
+    
+}
+.info1 p{
+  font-weight:500;
+  font-size: 20px;
+}
+.info1 img{
+  width: 200px;
+  height: 60px;
+}
+.info2{
+  padding: 20px;
+    width: 500px;
+    height: 250px;
+    margin-bottom: 30px;
+
+    
+}
+.info2 img{
+  width: 200px;
+  height: 60px;
+}
+.info2 p{
+  font-weight:500;
+  font-size: 20px;
+}
+
+.inputs{
+    width: 900px;
+    height: 600px;
+     border-radius: 10px;
+    box-shadow: 0px 0px 12px 5px rgba(0,0,0,0.74);
+}
+.inptform{
+  margin: 50px;
+  width: 700px;
+  height: 400px;
+}
+.inputs input{
+  width: 200px;
+  height: 40px;
+  margin-left: 20px;
+  font-size: 15px;
+  font-weight: bold;
+  border: none;
+  background-color: rgb(225, 223, 223);
+  border-radius: 5px;
+}
+.inputs textarea{
+  width: 660px;
+  height: 200px;
+  margin-left: 20px;
+  margin-top: 30px;
+  font-size: 20px;
+  font-weight: bold;
+  border: none;
+   background-color: rgb(225, 223, 223);
+  border-radius: 5px;
+}
+.inputs button{
+  width: 200px;
+  height: 50px;
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 18px;
+  margin-left: 480px;
+  margin-top: 20px;
+  background-color: red;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+footer {
+  width: 100%;
+  height: 430px;
+  background-color: red;
+  margin-top: 200px;
+}
+
+.copyright_p {
+  text-align: center;
+  padding: 20px 0 0 0;
+  border-top: 1px solid grey;
+}
+
+.footer_content {
+  display: flex;
+  justify-content: space-around;
+  align-items: center;
+  padding: 30px;
+}
+.item {
+  flex-direction: row;
+  width: 250px;
+  height: 300px;
+}
+.item input{
+  width: 200px;
+  height: 40px;
+  border-radius: 5px;
+  border: 2px solid white;
+  background: none;
+}
+
+.item h2 {
+  color: white;
+}
+.item a{
+  display: block;
+  text-decoration: none;
+  color: white;
+  font-size: 18px;
+  margin-bottom: 15px;
+  transition: color 0.3s ease-out;
+}
+.item a:hover{
+  color: black;
+}
+#item5 p{
+    color: grey;
+    font-size: 13px;
+}
+.item p {
+  color: white;
+}
+.qrtd{
+    display: flex;
+    justify-content: space-around;
+    gap: 10px;
+    width: 250px;
+    height: 110px;
+}
+.googleandapple{
+    flex-direction: row;
+    width: 110px;
+    height: 84px;
+}
+
+.item5links{
+    display: flex;
+    justify-content: space-around;
+    margin-top: 20px;
+    width: 250px;
+    height: 30px;
+}
